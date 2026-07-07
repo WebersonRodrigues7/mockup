@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="main">
+      <section class="sec1">
+        <div class="btn1"></div>
+        <div class="btn2"></div>
+        <div class="btn3"></div>
+      </section>
+      <main>
+        <section id="allbody">
+          <div class="divTop">
+            <header>
+              <div>
+                <p>VIVO</p>
+              </div>
+              <div class="floating"></div>
+              <div>
+                <img src="network.svg" alt="network" />
+                <p>4G</p>
+                <img src="batery.svg" alt="batery" />
+              </div>
+            </header>
+            <section id="divHorario">
+              <h1 id="dataAtual"></h1>
+            </section>
+            <section class="divBottom">
+              <img src="cam.svg" alt="cam">
+              <img src="flashlight.svg" alt="flashlight">
+            </section>
+          </div>
+        </section>
+      </main>
+      <section class="sec2">
+        <div></div>
+      </section>
+    </div>
+  </body>
+  <script>
+    const horario = new Date().toLocaleTimeString("pt-BR", {
+      hour: "2-digit",
+      minute: "2-digit",
+    });
+    const getH1 = window.document.getElementById("dataAtual");
+
+    getH1.textContent = `${horario}`;
+  </script>
+</html>
